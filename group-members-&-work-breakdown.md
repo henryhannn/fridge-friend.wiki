@@ -26,11 +26,12 @@
 
 ### Tuesday September 1
 
-Collaborative work - Deploy to Heroku, clarify duties based on what's been done
-Jack - shopping list backend setup
-Henry -
-Anya - Fridge show page frontend
-Nyki - User profile frontend design
+* Collaborative work - Deploy to Heroku, clarify duties based on what's been done
+* Jack - shopping list backend setup
+* Henry -
+* Anya - Fridge show page frontend
+* Nyki - User profile frontend design
 
 ### Wednesday September 2
 
+* Reconvene to plan out rest of the week
