@@ -1,1 +1,1 @@
-Welcome to the fridge-friends wiki!
+Fridge Friend Live
